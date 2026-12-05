@@ -74,8 +74,8 @@ HTTP_CACHE_TTL_SECONDS: Final = 60 * 60 * 24 * 30  # 30 days
 # Source endpoints (verified against the live docs; see docs/architecture.md)
 # --------------------------------------------------------------------------------------
 
-USCODE_DOWNLOAD_PAGE: Final = "https://uscode.house.gov/download/download.shtml"
-USCODE_PRIOR_RELEASE_POINTS: Final = "https://uscode.house.gov/download/priorreleasepoints.htm"
+USCODE_DOWNLOAD_PAGE: Final = "https://uscode.house.gov/download.html"
+USCODE_PRIOR_RELEASE_POINTS: Final = "https://uscode.house.gov/priorreleasepoints.html"
 USCODE_BASE: Final = "https://uscode.house.gov"
 USCODE_VIEW_URL: Final = (
     "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title26-section{section}"

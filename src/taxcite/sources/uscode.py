@@ -147,7 +147,7 @@ def discover_release_point(client: HttpClient) -> ReleasePoint:
     release_match = _RELEASE_RE.search(href)
     if release_match is None:  # pragma: no cover - guarded by the link regex
         raise SourceUnavailableError(f"could not read a release point from {href!r}")
-    url = href if href.startswith("http") else f"{USCODE_BASE}/download/{href.lstrip('/')}"
+    url = href if href.startswith("http") else f"{USCODE_BASE}/{href.lstrip('/')}"
     release = release_match.group("release")
     logger.info("current Title 26 release point: %s", release)
     return ReleasePoint(release=release, url=url)
